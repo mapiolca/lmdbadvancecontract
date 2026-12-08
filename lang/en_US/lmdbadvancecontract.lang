@@ -1,0 +1,16 @@
+# Lmdbadvancecontract module translations - en_US
+ModuleLmdbadvancecontractName=LMDB Advanced Contract
+ModuleLmdbadvancecontractDesc=Complementary module to the native Contract module: adds billing frequency, start/end dates and tacit renewal.
+ModuleLmdbadvancecontractDescLong=This module extends Dolibarr's Contract module with additional fields: billing frequency (monthly, bimonthly, quarterly, semiannual, annual), contract start date, contract end date and tacit renewal option. Designed to be merged into Dolibarr core.
+LmdbAdvanceContractSection=Advanced Contract (LMDB)
+FrequencyBilling=Billing Frequency
+DateStartContract=Contract Start Date
+DateEndContract=Contract End Date
+TacitRenewal=Tacit Renewal
+Monthly=Monthly
+Bimonthly=Bimonthly
+Quarterly=Quarterly
+Semiannual=Semiannual
+Annual=Annual
+Yes=Yes
+No=No

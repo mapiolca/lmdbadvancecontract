@@ -1,0 +1,16 @@
+# Lmdbadvancecontract module translations - fr_FR
+ModuleLmdbadvancecontractName=Contrat avancé LMDB
+ModuleLmdbadvancecontractDesc=Module complémentaire au module Contrat natif : ajoute fréquence de facturation, dates de début/fin et tacite reconduction.
+ModuleLmdbadvancecontractDescLong=Ce module étend le module Contrat de Dolibarr avec des champs supplémentaires : fréquence de facturation (mensuelle, bimensuelle, trimestrielle, semestrielle, annuelle), date de début du contrat, date de fin du contrat et option de tacite reconduction. Conçu pour être fusionné dans le core de Dolibarr.
+LmdbAdvanceContractSection=Contrat avancé (LMDB)
+FrequencyBilling=Fréquence de facturation
+DateStartContract=Date de début du contrat
+DateEndContract=Date de fin du contrat
+TacitRenewal=Tacite reconduction
+Monthly=Mensuelle
+Bimonthly=Bimensuelle
+Quarterly=Trimestrielle
+Semiannual=Semestrielle
+Annual=Annuelle
+Yes=Oui
+No=Non
