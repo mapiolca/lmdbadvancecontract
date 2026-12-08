@@ -109,7 +109,7 @@ class modLmdbadvancecontract extends DolibarrModules
 		// Module parts
 		$this->module_parts = array(
 			'hooks' => array('data' => array('contrat/card')),
-			'triggers' => 0,
+			'triggers' => array('data' => array('contrat/card', 'contrat/agenda')),
 			'login' => 0,
 			'substitutions' => 0,
 			'menus' => 0,
